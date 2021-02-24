@@ -1,25 +1,5 @@
 == 02. CS basics, Algorithms & Data structures
 
-//+++ <details><summary> +++
-//Overview
-//+++ </summary><div> +++
-//
-//- <<BigONotation, Big O notation>>
-//
-//- Basic Data structures
-//
-//    Stack
-//    Linked List
-//    Array
-//
-//- Advanced Data structures
-//
-//    Hash table
-//    Binary search tree
-//
-//- Algorithms
-//+++ </div></details> +++
-
 [[BigONotation]]
 +++ <details><summary> +++
 Big O notation
