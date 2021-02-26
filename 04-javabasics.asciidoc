@@ -1,5 +1,6 @@
 == 04. Java basics.
 
+//region Description
 +++ <details><summary> +++
 Equals & hashcode
 +++ </summary><div> +++
@@ -35,4 +36,5 @@ Equals & hashcode
     Одинаковый хэш-код может быть у двух разных объектов.
 
 +++ </div></details> +++
+//endregion
 
