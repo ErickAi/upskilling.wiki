@@ -1,1 +1,3 @@
 Welcome to the upskilling wiki!
+
+https://powerman.name/doc/asciidoc#anchor-2[asciidoc cheatsheets]

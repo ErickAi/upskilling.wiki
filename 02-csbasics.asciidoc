@@ -1,36 +1,45 @@
-== 02. CS basics, Algorithms & Data structures
+- 02. CS basics, Algorithms & Data structures
 
-[[BigONotation]]
+:O-1: pass:quotes[[.label.green]#O (1)#]
+:O-logN: pass:q[[.label.yellow]#O (log n)#]
+:O-N: pass:q[[.label.red]#O (n)#]
+:O-HN: pass:q[[.label.red]#O (h / n)#]
+
+// region Big O notation
 +++ <details><summary> +++
 Big O notation
 +++ </summary><div> +++
 
-- Обозначение вычислительной сложности алгоритма (по времени выполнения и используемой памяти). Показывает как растет число действий, выполняемых алгоритмом в зависимости от количества входных данных.
+- Обозначение вычислительной сложности алгоритма (по времени выполнения и используемой памяти).
+Показывает как растет число действий, выполняемых алгоритмом в зависимости от количества входных данных.
 - Математическое обозначение для сравнения асимптотического поведения (асимптотики) функций.
 +++ </div></details> +++
-
+//endregion
+// region Stack
 +++ <details><summary> +++
 Stack
 +++ </summary><div> +++
 
-- Cтруктура данных, представляющая собой упорядоченный набор элементов, в которой добавление новых элементов и удаление существующих производится с одного конца, называемого вершиной стека.
+- (Cтруктура данных) упорядоченный набор элементов, в которой добавление новых элементов и удаление существующих производится с одного конца, называемого вершиной стека.
 - LIFO last-in, first-out
 - Операции
 
     empty — проверка стека на наличие в нем элементов,
     push — операция вставки нового элемента,
     pop — операция удаления нового элемента.
-    (java) peek - получение элемента из стека без его удаления.
-    (java) search  - поиск индекса объекта в стеке
-    (java) extends Vector - 80+ методов
+    * peek - получение элемента из стека без его удаления.
+    * search  - поиск индекса объекта в стеке
+    * extends Vector - 80+ методов
+    * - java implementation
 
 +++ </div></details> +++
-
+//endregion
+// region Queue
 +++ <details><summary> +++
 Queue
 +++ </summary><div> +++
 
-- Cтруктура данных, представляющая собой упорядоченный набор элементов, в которой добавление новых элементов производится с одного конца, а удаление существующих - с другого.
+- (структура данных) Упорядоченный набор элементов, в которой добавление новых элементов производится с одного конца, а удаление существующих - с другого.
 - FIFO first-in, first-out
 - Операции
 
@@ -38,6 +47,161 @@ Queue
     push (add*) — операция вставки нового элемента,
     pop (pull*) — операция удаления нового элемента,
     size — операция получения количества элементов в очереди.
-    (java) peek - получение элемента из стека без его удаления.
+    * peek - получение элемента из стека без его удаления.
+    * - java implementation
 
 +++ </div></details> +++
+//endregion
+// region Array
++++ <details><summary> +++
+Array
++++ </summary><div> +++
+
+- (Cтруктура данных) набор однотипных элементов, доступ к которым осуществляется по индексу.
+- Динамический массив может изменять свой размер в зависимости от количества элементов в нём.
+- Операции
+
+    empty — проверка очереди на наличие в ней элементов,
+    add(x) - Добавление в массив элемента x.
+    set(i,x) (add(i,x)*) - В i-ую ячейку массива записывается элемент x.
+    get(i) — операция получения элемента из i-той ячейки,
+    del() - * java has no implementation
+    * remove(i) - Удаляет последний элемент массива.
+    size — операция получения количества элементов в очереди.
+    * - java ArrayList implementation
+
++++ </div></details> +++
+//endregion
+// region Linked list
++++ <details><summary> +++
+Linked list
++++ </summary><div> +++
+
+- Связный список - структура данных, состоящая из элементов, содержащих помимо собственных данных ссылки на следующий и/или предыдущий элемент списка.
+С помощью списков можно реализовать такие структуры данных как стек и очередь.
+- Односвязный, двусвязный, циклический
+
++++ </div></details> +++
+// endregion
+// region Hash table
++++ <details><summary> +++
+Hash table
++++ </summary><div> +++
+
+- структура данных для хранения пар ключей и их значений. По сути это ассоциативный массив, в котором ключ представлен в виде хеш-функции.
+
+- для обеспечения быстрых операций вставки, поиска и удаления элементов (в среднем {O-1})
+- Хеш-функция - осуществляет *преобразование массива входных данных произвольной длины в*
+(выходную) битовую строку установленной длины, выполняемое определённым алгоритмом.
+- по способу разрешения коллизий - два основных вида хеш-таблиц: с открытой адресацией и цепочками.
+
+    с открытой адресацией - Хеш-таблица содержит массив элементов пар ключ-значение (разрешение коллизий - метод двойного хеширования)
+    с цепочками - Хеш-таблица содержит массив корзин (бакетов) в которые помещаются списки пар ключ-значение.
+
+*имплементация Java HashMap*
+[.small, cols="1,3,4m"]
+|==================================
+2+|      проверяем key на null               | key == null
+>| true | добавляем пару с ключом null       | putForNullKey(*value*)
+2+| вычисляем хешкод ключа и хеш от хешкода  | hash(*key*.hashCode())
+2+| определяем индекс бакета в массиве       | indexFor(*hash*, tableLength)
+2+| ищем совпадение хеша и ключа             | if (e.hash == hash && (e.key == key \|\| key.equals(e.key)))
+>| true | перезаписываем *value*             | V oldValue = e.value; e.value = value; *return* oldValue;
+>| else | добавляем *key-value*              | addNode(hash, key, value, index)
+>|      | достаем цепочку элементов          | Node<K, V> *pair* = table[index];
+>|      | кладем новый элемент со цепочкой   | table[index] = new Node<K, V>(hash, key, value, *pair*);
+|==================================
+
++++ </div></details> +++
+// endregion
+// region Runtime Complexity of data structure
++++ <details><summary> +++
+Runtime Complexity of data structure
++++ </summary><div> +++
+
+* {O-HN} h - the table capacity
+
+[.small, cols="4,^2,^2,^2,^2,^2,^2,^2,^2,^4"]
+|==================================
+|Data structure    8+| Time complexity                                                                  | Space complexity
+|                  4+| Average                              4+| Worst                                   | Worst
+|                    | access | search | insertion | deletion | access | search | insertion | deletion  |
+|Array               | {O-1}  | {O-N}  | {O-N}     | {O-N}    | {O-1}  | {O-N}  | {O-N}     | {O-N}     | {O-N}
+|Stack               | {O-N}  | {O-N}  | {O-1}     | {O-1}    | {O-N}  | {O-N}  | {O-1}     | {O-1}     | {O-N}
+|Queue               | {O-N}  | {O-N}  | {O-1}     | {O-1}    | {O-N}  | {O-N}  | {O-1}     | {O-1}     | {O-N}
+|Singly-Linked List  | {O-n}  | {O-N}  | {O-1}     | {O-1}    | {O-N}  | {O-N}  | {O-1}     | {O-1}     | {O-N}
+|==================================
+
++++ </div></details> +++
+// endregion
+// region Runtime Complexity of Java Collections
++++ <details><summary> +++
+Runtime Complexity of Java Collections
++++ </summary><div> +++
+
+* {O-HN} h - the table capacity
+
+[.small, cols="5,^2,^2,^2,^2,^2,5", padding = 0, options="header"]
+|==================================
+|List                 | Add       | Remove   | Get      | Contains | Next  | Data Structure
+|ArrayList            | {O-1}     |  {O-N}   | {O-1}    |   {O-N}  | {O-1} | Array
+|LinkedList           | {O-1}     |  {O-1}   | {O-N}    |   {O-N}  | {O-1} | Linked List
+|CopyOnWriteArrayList | {O-N}     |  {O-N}   | {O-1}    |   {O-N}  | {O-1} | Array
+|==================================    
+
+[.small, cols="5,^2,^2,^2,^2,^2,5", options="header"]
+|==================================
+|Set                   | Add      |  Remove  | Contains |   Next   | Size  | Data Structure
+|HashSet               | {O-1}    | {O-1}    | {O-1}    | {O-HN}   | {O-1} | Hash Table
+|LinkedHashSet         | {O-1}    | {O-1}    | {O-1}    | {O-1}    | {O-1} | Hash Table + Linked List
+|EnumSet               | {O-1}    | {O-1}    | {O-1}    | {O-1}    | {O-1} | Bit Vector
+|TreeSet               | {O-logN} | {O-logN} | {O-logN} | {O-logN} | {O-1} | Red-black tree
+|CopyOnWriteArraySet   | {O-N}    | {O-N}    | {O-N}    | {O-1}    | {O-1} | Array
+|ConcurrentSkipListSet | {O-logN} | {O-logN} | {O-logN} | {O-1}    | {O-N} | Skip List
+|==================================
+
+[.small, cols="5,^2,^2,^2,^2,^2,5",options="header"]
+|==================================
+|Map                   | Add      | Remove   | Get      | ContainsKey |   Next   | Data Structure
+|HashMap               | {O-1}    | {O-1}    | {O-1}    |   {O-1}     | {O-HN}   | Hash Table
+|LinkedHashMap         | {O-1}    | {O-1}    | {O-1}    |   {O-1}     | {O-1}    | Hash Table + Linked List
+|IdentityHashMap       |          |          | {O-1}    |   {O-1}     | {O-HN}   | Array
+|WeakHashMap           |          |          | {O-1}    |   {O-1}     | {O-HN}   | Hash Table
+|EnumMap               |          |          | {O-1}    |   {O-1}     | {O-1}    | Array
+|TreeMap               | {O-logN} | {O-logN} | {O-logN} |   {O-logN}  | {O-logN} | Red-black tree
+|ConcurrentHashMap     |          |          | {O-1}    |   {O-1}     | {O-HN}   | Hash Tables
+|ConcurrentSkipListMap |          |          | {O-logN} |   {O-logN}  | {O-1}    | Skip List
+|==================================
+
+[.small, cols="5,^2,^2,^2,^2,^2,5",options="header"]
+|==================================
+|Queue                   |  Offer   | Peak   |   Poll   | Remove   | Size   | Data Structure
+|PriorityQueue           | {O-logN} | {O-1}  | {O-logN} |  {O-N}   | {O-1}  | Priority Heap
+|LinkedList              | {O-1}    | {O-1}  | {O-1}    |  {O-1}   | {O-1}  | Array
+|ArrayDequeue            | {O-1}    | {O-1}  | {O-1}    |  {O-N}   | {O-1}  | Linked List
+|ConcurrentLinkedQueue   | {O-1}    | {O-1}  | {O-1}    |  {O-N}   | {O-N}  | Linked List
+|ArrayBlockingQueue      | {O-1}    | {O-1}  | {O-1}    |  {O-N}   | {O-1}  | Array
+|PriorirityBlockingQueue | {O-logN} | {O-1}  | {O-logN} |  {O-N}   | {O-1}  | Priority Heap
+|SynchronousQueue        | {O-1}    | {O-1}  | {O-1}    |  {O-N}   | {O-1}  | None!
+|DelayQueue              | {O-logN} | {O-1}  | {O-logN} |  {O-N}   | {O-1}  | Priority Heap
+|LinkedBlockingQueue     | {O-1}    | {O-1}  | {O-1}    |  {O-N}   | {O-1}  | Linked List
+|==================================
+
++++ </div></details> +++
+// endregion
+
+++++
+<style>
+.label {
+    color: #fff;
+    padding: .1em .2em .2em;
+    font-weight: 700;
+    border-radius: .25em;
+    font-size: 80%;
+}
+
+.green {background-color: #009d00;}
+.yellow {background-color: #8dac02;}
+.red {background-color: #c83838;}
+</style>
+++++

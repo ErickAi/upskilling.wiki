@@ -1,6 +1,6 @@
-== 04. Java basics.
+- 04. Java basics.
 
-//region Description
+//region Equals & hashcode
 +++ <details><summary> +++
 Equals & hashcode
 +++ </summary><div> +++
@@ -38,3 +38,22 @@ Equals & hashcode
 +++ </div></details> +++
 //endregion
 
+//region Serialization
++++ <details><summary> +++
+Serialization
++++ </summary><div> +++
+
+- Сериализация — это процесс сохранения состояния объекта в последовательность байт.
+
+
+- Десериализация — это процесс восстановления объекта из этих байт.
+
+- interface Serializable
+
+- serialVersionUID - уникальный идентификатор версии сериализованного класса
+
+- При сериализации объекта сериализуются все объекты, на которые он ссылается в своих переменных экземпляра.
+
+- transient  - для исключения поля из сериализации. При десериализации поле принимает значение null.
++++ </div></details> +++
+//endregion
