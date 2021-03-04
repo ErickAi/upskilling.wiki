@@ -7,7 +7,7 @@
 
 // region Big O notation
 +++ <details><summary> +++
-Big O notation
+*Big O notation*
 +++ </summary><div> +++
 
 - Обозначение вычислительной сложности алгоритма (по времени выполнения и используемой памяти).
@@ -17,7 +17,7 @@ Big O notation
 //endregion
 // region Stack
 +++ <details><summary> +++
-Stack
+*Stack*
 +++ </summary><div> +++
 
 - (Cтруктура данных) упорядоченный набор элементов, в которой добавление новых элементов и удаление существующих производится с одного конца, называемого вершиной стека.
@@ -36,7 +36,7 @@ Stack
 //endregion
 // region Queue
 +++ <details><summary> +++
-Queue
+*Queue*
 +++ </summary><div> +++
 
 - (структура данных) Упорядоченный набор элементов, в которой добавление новых элементов производится с одного конца, а удаление существующих - с другого.
@@ -54,7 +54,7 @@ Queue
 //endregion
 // region Array
 +++ <details><summary> +++
-Array
+*Array*
 +++ </summary><div> +++
 
 - (Cтруктура данных) набор однотипных элементов, доступ к которым осуществляется по индексу.
@@ -74,7 +74,7 @@ Array
 //endregion
 // region Linked list
 +++ <details><summary> +++
-Linked list
+*Linked list*
 +++ </summary><div> +++
 
 - Связный список - структура данных, состоящая из элементов, содержащих помимо собственных данных ссылки на следующий и/или предыдущий элемент списка.
@@ -85,7 +85,7 @@ Linked list
 // endregion
 // region Hash table
 +++ <details><summary> +++
-Hash table
+*Hash table*
 +++ </summary><div> +++
 
 - структура данных для хранения пар ключей и их значений. По сути это ассоциативный массив, в котором ключ представлен в виде хеш-функции.
@@ -116,7 +116,7 @@ Hash table
 // endregion
 // region Runtime Complexity of data structure
 +++ <details><summary> +++
-Runtime Complexity of data structure
+*Runtime Complexity of data structure*
 +++ </summary><div> +++
 
 * {O-HN} h - the table capacity
@@ -136,12 +136,12 @@ Runtime Complexity of data structure
 // endregion
 // region Runtime Complexity of Java Collections
 +++ <details><summary> +++
-Runtime Complexity of Java Collections
+*Runtime Complexity of Java Collections*
 +++ </summary><div> +++
 
 * {O-HN} h - the table capacity
 
-[.small, cols="5,^2,^2,^2,^2,^2,5", padding = 0, options="header"]
+[.small, cols="5,^2,^2,^2,^2,^2,5", options="header"]
 |==================================
 |List                 | Add       | Remove   | Get      | Contains | Next  | Data Structure
 |ArrayList            | {O-1}     |  {O-N}   | {O-1}    |   {O-N}  | {O-1} | Array
@@ -190,6 +190,7 @@ Runtime Complexity of Java Collections
 +++ </div></details> +++
 // endregion
 
+//<style/>
 ++++
 <style>
 .label {

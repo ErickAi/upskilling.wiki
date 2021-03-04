@@ -1,0 +1,71 @@
+- 07. Modern Java Versions Specifics
+
+//region Functional interfaces
++++ <details><summary> +++
+*Functional interfaces*
++++ </summary><div> +++
+
+- интерфейс с одним не реализованным (абстрактным) методом.
+- могут присутствовать методы без ограничений по реализации - ``abstract``, ``default``, методы класса ``Object``,
+- @FunctionalInterface - аннотация для компилятора для разрешения конфликтов на этапе сборки
+- Базовые функциональные интерфейсы Java 8 размещенные в пакете java.util.function
+(основные расширяются Bi-формами и для примитивных типов)
+
+[.small, cols="2a,5,6a", options="header"]
+|==================================
+|interface         | description       | code
+|Predicate         | Проверяет соблюдения некоторого условия.
+|[source, java]
+@FunctionalInterface
+public interface Predicate<T> {
+    boolean test(T t);
+
+|Consumer         | Принимает в качестве входного аргумента объект типа T, совершает действия, ничего не возвращает
+|[source, java]
+@FunctionalInterface
+public interface Consumer<T> {
+   void accept(T t);
+}
+
+|Supplier         | Не принимает никаких аргументов, но возвращает некоторый объект типа T
+|[source, java]
+@FunctionalInterface
+public interface Supplier<T> {
+   T get();
+}
+
+|Function         | Принимает аргумент T и приводит его к объекту типа R, который и возвращается как результат
+|[source, java]
+@FunctionalInterface
+public interface Supplier<T> {
+   T get();
+}
+
+a|UnaryOperator         | принимает в качестве параметра объект типа T, выполняет операции и возвращает объект того же типа T:
+|[source, java]
+@FunctionalInterface
+public interface UnaryOperator<T> {
+   T apply(T t);
+}
+
+|==================================
++++ </div></details> +++
+//endregion
+//region Lambda
++++ <details><summary> +++
+*Lambda*
++++ </summary><div> +++
+
+
++++ </div></details> +++
+//endregion
+
+
+//region Stream API
++++ <details><summary> +++
+*Stream API*
++++ </summary><div> +++
+
+
++++ </div></details> +++
+//endregion

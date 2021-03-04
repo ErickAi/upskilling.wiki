@@ -2,7 +2,7 @@
 
 //region Equals & hashcode
 +++ <details><summary> +++
-Equals & hashcode
+*Equals & hashcode*
 +++ </summary><div> +++
 
 - Equals - логическое равенство объектов
@@ -40,7 +40,7 @@ Equals & hashcode
 
 //region Serialization
 +++ <details><summary> +++
-Serialization
+*Serialization*
 +++ </summary><div> +++
 
 - Сериализация — это процесс сохранения состояния объекта в последовательность байт.
