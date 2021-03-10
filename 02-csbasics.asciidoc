@@ -1,4 +1,4 @@
-- 02. CS basics, Algorithms & Data structures
+// 02. CS basics, Algorithms & Data structures
 
 :O-1: pass:quotes[[.label.green]#O (1)#]
 :O-logN: pass:q[[.label.yellow]#O (log n)#]

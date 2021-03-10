@@ -1,4 +1,4 @@
-- 07. Modern Java Versions Specifics
+// 07. Modern Java Versions Specifics
 
 //region Functional interfaces
 +++ <details><summary> +++
