@@ -1,0 +1,14 @@
+// 13. Spring
+
+//region Spring framework
++++ <details><summary> +++
+Spring framework
++++ </summary><div> +++
+
+Универсальный фреймворк с открытым исходным кодом для Java-платформы.
+Основное назначение - инверсия зависимостей (inversion of control / dependency injection).
+Включает в себя несколько фреймворков различной функциональности.
+Предоставляет инфраструктуру и инструменты. (RDBMS, NoSQL, WEB, Batch)
+
++++ </div></details> +++
+//endregion

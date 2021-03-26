@@ -1,3 +1,56 @@
-Welcome to the upskilling wiki!
-
 https://powerman.name/doc/asciidoc#anchor-2[asciidoc cheatsheets]
+
+== Interview FAQ
+
+=== Coding task => Patterns
+
+    create immutable object, rid of duplicates, concatinate string collection
+
+- Structure
+- Naming
+- Validation
+- Exceptions
+
+=== Java basics
+- Immutable Object
+- String, primitives and wrappers
+- Equals and HashCode => Collections (HashSet / HashMap)
+
+=== Collections
+- Hierarchy
+- Array vs Linked
+- HashSet and HashTable (balanced tree)
+- Complexity
+
+=== Stream API
+- Functional interfaces
+- Lambda and Stream API
+- Operation examples (intermediate and terminated)
+
+=== OOP and Design patterns
+- SOLID
+- Patterns (just basic concepts)
+- Some example
+
+=== Spring
+- Definition and purpose
+- IOC
+- Kinds of bean injection
+- Bean scopes and lifecycle
+- AOP
+
+=== SQL
+- Coding task (join, grop by, conditions)
+
+=== JPA
+- Hibernate entity lifecycle
+- Transactions
+- Isolation levels
+
+=== Testing
+- Test classification (Testing pyramid)
+- Useful libraries (your stack)
+- Mock & Stub
+
+=== Multithreading
+-
