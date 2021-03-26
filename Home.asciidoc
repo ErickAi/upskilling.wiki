@@ -49,6 +49,7 @@ https://powerman.name/doc/asciidoc#anchor-2[asciidoc cheatsheets]
 
 === Testing
 - Test classification (Testing pyramid)
+- Unit vs Integration vs Api vs Functional test
 - Useful libraries (your stack)
 - Mock & Stub
 
