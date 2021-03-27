@@ -128,7 +128,7 @@
 
 * {O-HN} h - the table capacity
 
-[.small, cols="5,^2,^2,^2,^2,^2,5", options="header"]
+[.small, cols="5,^2,^2,^2,^2,^2,5", options="header", width="100%"]
 |==================================
 |List                 | Add       | Remove   | Get      | Contains | Next  | Data Structure
 |ArrayList            | {O-1}     |  {O-N}   | {O-1}    |   {O-N}  | {O-1} | Array
@@ -136,7 +136,7 @@
 |CopyOnWriteArrayList | {O-N}     |  {O-N}   | {O-1}    |   {O-N}  | {O-1} | Array
 |==================================    
 
-[.small, cols="5,^2,^2,^2,^2,^2,5", options="header"]
+[.small, cols="5,^2,^2,^2,^2,^2,5", options="header", width="100%"]
 |==================================
 |Set                   | Add      |  Remove  | Contains |   Next   | Size  | Data Structure
 |HashSet               | {O-1}    | {O-1}    | {O-1}    | {O-HN}   | {O-1} | Hash Table
@@ -147,7 +147,7 @@
 |ConcurrentSkipListSet | {O-logN} | {O-logN} | {O-logN} | {O-1}    | {O-N} | Skip List
 |==================================
 
-[.small, cols="5,^2,^2,^2,^2,^2,5",options="header"]
+[.small, cols="5,^2,^2,^2,^2,^2,5",options="header", width="100%"]
 |==================================
 |Map                   | Add      | Remove   | Get      | ContainsKey |   Next   | Data Structure
 |HashMap               | {O-1}    | {O-1}    | {O-1}    |   {O-1}     | {O-HN}   | Hash Table
@@ -160,7 +160,7 @@
 |ConcurrentSkipListMap |          |          | {O-logN} |   {O-logN}  | {O-1}    | Skip List
 |==================================
 
-[.small, cols="5,^2,^2,^2,^2,^2,5",options="header"]
+[.small, cols="5,^2,^2,^2,^2,^2,5",options="header", width="100%"]
 |==================================
 |Queue                   |  Offer   | Peak   |   Poll   | Remove   | Size   | Data Structure
 |PriorityQueue           | {O-logN} | {O-1}  | {O-logN} |  {O-N}   | {O-1}  | Priority Heap

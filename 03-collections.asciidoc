@@ -1,4 +1,8 @@
 // 03. Collections
+:O-1: pass:quotes[[.label.green]#O (1)#]
+:O-logN: pass:q[[.label.yellow]#O (log n)#]
+:O-N: pass:q[[.label.red]#O (n)#]
+:O-HN: pass:q[[.label.red]#O (h / n)#]
 
 // region Hierarchy
 +++ <details><summary> +++
@@ -33,3 +37,75 @@ image:https://github.com/ErickAi/upskilling/blob/master/images/Java-Map-hierarch
 
 +++ </div></details> +++
 //endregion
+// region Runtime Complexity of Java Collections
++++ <details><summary> +++
+*Runtime Complexity of Java Collections*
++++ </summary><div> +++
+
+* {O-HN} h - the table capacity
+
+[.small, cols="5,^2,^2,^2,^2,^2,5", options="header", width="100%"]
+|==================================
+|List                 | Add       | Remove   | Get      | Contains | Next  | Data Structure
+|ArrayList            | {O-1}     |  {O-N}   | {O-1}    |   {O-N}  | {O-1} | Array
+|LinkedList           | {O-1}     |  {O-1}   | {O-N}    |   {O-N}  | {O-1} | Linked List
+|CopyOnWriteArrayList | {O-N}     |  {O-N}   | {O-1}    |   {O-N}  | {O-1} | Array
+|==================================
+
+[.small, cols="5,^2,^2,^2,^2,^2,5", options="header", width="100%"]
+|==================================
+|Set                   | Add      |  Remove  | Contains |   Next   | Size  | Data Structure
+|HashSet               | {O-1}    | {O-1}    | {O-1}    | {O-HN}   | {O-1} | Hash Table
+|LinkedHashSet         | {O-1}    | {O-1}    | {O-1}    | {O-1}    | {O-1} | Hash Table + Linked List
+|EnumSet               | {O-1}    | {O-1}    | {O-1}    | {O-1}    | {O-1} | Bit Vector
+|TreeSet               | {O-logN} | {O-logN} | {O-logN} | {O-logN} | {O-1} | Red-black tree
+|CopyOnWriteArraySet   | {O-N}    | {O-N}    | {O-N}    | {O-1}    | {O-1} | Array
+|ConcurrentSkipListSet | {O-logN} | {O-logN} | {O-logN} | {O-1}    | {O-N} | Skip List
+|==================================
+
+[.small, cols="5,^2,^2,^2,^2,^2,5",options="header", width="100%"]
+|==================================
+|Map                   | Add      | Remove   | Get      | ContainsKey |   Next   | Data Structure
+|HashMap               | {O-1}    | {O-1}    | {O-1}    |   {O-1}     | {O-HN}   | Hash Table
+|LinkedHashMap         | {O-1}    | {O-1}    | {O-1}    |   {O-1}     | {O-1}    | Hash Table + Linked List
+|IdentityHashMap       |          |          | {O-1}    |   {O-1}     | {O-HN}   | Array
+|WeakHashMap           |          |          | {O-1}    |   {O-1}     | {O-HN}   | Hash Table
+|EnumMap               |          |          | {O-1}    |   {O-1}     | {O-1}    | Array
+|TreeMap               | {O-logN} | {O-logN} | {O-logN} |   {O-logN}  | {O-logN} | Red-black tree
+|ConcurrentHashMap     |          |          | {O-1}    |   {O-1}     | {O-HN}   | Hash Tables
+|ConcurrentSkipListMap |          |          | {O-logN} |   {O-logN}  | {O-1}    | Skip List
+|==================================
+
+[.small, cols="5,^2,^2,^2,^2,^2,5",options="header", width="100%"]
+|==================================
+|Queue                   |  Offer   | Peak   |   Poll   | Remove   | Size   | Data Structure
+|PriorityQueue           | {O-logN} | {O-1}  | {O-logN} |  {O-N}   | {O-1}  | Priority Heap
+|LinkedList              | {O-1}    | {O-1}  | {O-1}    |  {O-1}   | {O-1}  | Array
+|ArrayDequeue            | {O-1}    | {O-1}  | {O-1}    |  {O-N}   | {O-1}  | Linked List
+|ConcurrentLinkedQueue   | {O-1}    | {O-1}  | {O-1}    |  {O-N}   | {O-N}  | Linked List
+|ArrayBlockingQueue      | {O-1}    | {O-1}  | {O-1}    |  {O-N}   | {O-1}  | Array
+|PriorirityBlockingQueue | {O-logN} | {O-1}  | {O-logN} |  {O-N}   | {O-1}  | Priority Heap
+|SynchronousQueue        | {O-1}    | {O-1}  | {O-1}    |  {O-N}   | {O-1}  | None!
+|DelayQueue              | {O-logN} | {O-1}  | {O-logN} |  {O-N}   | {O-1}  | Priority Heap
+|LinkedBlockingQueue     | {O-1}    | {O-1}  | {O-1}    |  {O-N}   | {O-1}  | Linked List
+|==================================
+
++++ </div></details> +++
+// endregion
+
+//<style/>
+++++
+<style>
+.label {
+    color: #fff;
+    padding: .1em .2em .2em;
+    font-weight: 700;
+    border-radius: .25em;
+    font-size: 80%;
+}
+
+.green {background-color: #009d00;}
+.yellow {background-color: #8dac02;}
+.red {background-color: #c83838;}
+</style>
+++++
