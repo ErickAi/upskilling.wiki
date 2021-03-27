@@ -45,7 +45,8 @@ https://powerman.name/doc/asciidoc#anchor-2[asciidoc cheatsheets]
 === JPA
 - Hibernate entity lifecycle
 - Transactions
-- Isolation levels
+- Isolation levels (default DB isolation (PG - READ COMMITTED, ORA - REPEATABLE READ))
+- Propagations
 
 === Testing
 - Test classification (Testing pyramid)

@@ -2,13 +2,71 @@
 
 //region Spring framework
 +++ <details><summary> +++
-Spring framework
+*Spring framework*
 +++ </summary><div> +++
 
-Универсальный фреймворк с открытым исходным кодом для Java-платформы.
-Основное назначение - инверсия зависимостей (inversion of control / dependency injection).
-Включает в себя несколько фреймворков различной функциональности.
-Предоставляет инфраструктуру и инструменты. (RDBMS, NoSQL, WEB, Batch)
+[small]#- Универсальный фреймворк с открытым исходным кодом для Java-платформы. +
+- Включает в себя несколько фреймворков различной функциональности. +
+- Основное назначение - создание инфраструктуры (RDBMS, NoSQL, WEB, Batch) и инверсия зависимостей (inversion of control / dependency injection).#
+
+[small]#- IoC – Inversion of Control (library vs framework) +
+- DI – Dependency Injection +
+- DIP – Dependency Inversion Principle#
 
 +++ </div></details> +++
 //endregion
+//region Bean scopes, injection types
++++ <details><summary> +++
+*Bean scopes, injection types*
++++ </summary><div> +++
+
+[small]#- Injection types. +
+- new Object() - объект не управляется спрингом. +
+- field injection - жесткое задание зависимостей. В тестах не замокать. +
+- method (setter) injection
+- `@Qualifier` and `@Primary`#
+
+
+[.small, cols="3,2,2,2,2"]
+|==================================
+| singleton (default) | globalSession | session | request | prototype |
+|==================================
+
++++ </div></details> +++
+//endregion
+//region Bean lifecycle
++++ <details><summary> +++
+*Bean lifecycle*
++++ </summary><div> +++
+
+[small]#- Spring context - содержит информацию о всех бинах и их дефинишенах.# +
+[small]#- Bean definition - объект, хранящий информацию о бине#
+
+[.small,cols="2,5a"]
+|==================================
+|BeanDefenitionReader +
+ClassPathDefinitionScanner
+|[small]#- XML configuration reader +
+- Сканирует объявление бинов `@Bean` и `@Component` (и наследников).#
+|BeanFactory
+|[small]#- Настройка фабрики и обработка BeanDefinitions. +
+`BeanFactoryPostProcessor` +
+- Создает бины - синглтоны, складывает в контейнер.#
+|BeanPostProcessor
+|[small]#- Настройка инфраструктуры спринга (CommonAnnotations) +
+`postProcessBeforeInitialization(Object bean, String beanName)` +
+- *_Кастомная настройка переопределенных/собственных бинов_ - `@PostConstruct` / `afterPropertySet`* +
+- Настройка прокси объектов +
+`postProcessAfterInitialization(Object bean, String beanName)`#
+|ApplicationListener
+|[small]#- Настройка приложения, использующая прокси спринга (например — обращение к базе). +
+`ContextRefreshedEvent`#
+|ApplicationListener +
+`ContextStoppedEvent` / `ContextClosedEvent`
+|[small]#- Завершение приложения. +
+`@PreDestroy`#
+|==================================
+
++++ </div></details> +++
+//endregion
+
