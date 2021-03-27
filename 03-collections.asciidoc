@@ -6,7 +6,7 @@
 +++ </summary><div> +++
 
 image:https://github.com/ErickAi/upskilling/blob/master/images/Collection-Framework-hierarchy.png["Collection-Framework-hierarchy"]
-image:https://github.com/ErickAi/upskilling/blob/master/images/Java-Map-hierarchy.png["Java-Map-hierarchy"]
+image:https://github.com/ErickAi/upskilling/blob/master/images/Java-Map-hierarchy.png["Java-Map-hierarchy", widht=auto]
 
 +++ </div></details> +++
 // endregion
