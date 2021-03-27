@@ -5,9 +5,7 @@
 *Hierarchy*
 +++ </summary><div> +++
 
-image:/images/Collection-Framework-hierarchy.png[
-"My screenshot",
-link="images/Collection-Framework-hierarchy.png"]
+image:https://github.com/ErickAi/upskilling/blob/master/images/Collection-Framework-hierarchy.png["Collection-Framework-hierarchy",height=32]
 
 +++ </div></details> +++
 // endregion
