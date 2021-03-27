@@ -4,9 +4,11 @@
 +++ <details><summary> +++
 *Hierarchy*
 +++ </summary><div> +++
+
 image:/images/Collection-Framework-hierarchy.png[
 "My screenshot",
 link="images/Collection-Framework-hierarchy.png"]
+
 +++ </div></details> +++
 // endregion
 
@@ -32,3 +34,9 @@ link="images/Collection-Framework-hierarchy.png"]
 
 +++ </div></details> +++
 //endregion
+
+
+image:/images/Collection-Framework-hierarchy.png[
+"My screenshot",
+link="images/Collection-Framework-hierarchy.png"]
+
