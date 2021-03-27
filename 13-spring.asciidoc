@@ -22,12 +22,11 @@
 
 [small]#- Injection types. +
 - new Object() - объект не управляется спрингом. +
-- field injection - жесткое задание зависимостей. В тестах не замокать. +
-- method (setter) injection
-- `@Qualifier` and `@Primary`#
+- field injection - жесткое задание зависимостей.
+В тестах не замокать. +
+- method (setter) injection - `@Qualifier` and `@Primary`#
 
-
-[.small, cols="3,2,2,2,2"]
+[.small,cols="3,2,2,2,2"]
 |==================================
 | singleton (default) | globalSession | session | request | prototype |
 |==================================
@@ -59,7 +58,8 @@ ClassPathDefinitionScanner
 - Настройка прокси объектов +
 `postProcessAfterInitialization(Object bean, String beanName)`#
 |ApplicationListener
-|[small]#- Настройка приложения, использующая прокси спринга (например — обращение к базе). +
+|[small]#- *_Настройка приложения, использующая прокси спринга_* +
+(например — обращение к базе). +
 `ContextRefreshedEvent`#
 |ApplicationListener +
 `ContextStoppedEvent` / `ContextClosedEvent`

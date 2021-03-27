@@ -1,0 +1,34 @@
+// 03. Collections
+
+// region Hierarchy
++++ <details><summary> +++
+*Hierarchy*
++++ </summary><div> +++
+image:/images/Collection-Framework-hierarchy.png[
+"My screenshot",
+link="images/Collection-Framework-hierarchy.png"]
++++ </div></details> +++
+// endregion
+
+// region Hierarchy
++++ <details><summary> +++
+*HashMap*
++++ </summary><div> +++
+
+*имплементация Java HashMap*
+
+[.small,cols="1,3,4m"]
+|==================================
+2+|      проверяем key на null               | ```key == null```
+>| true | добавляем пару с ключом null       | ```putForNullKey(*value*)```
+2+| вычисляем хешкод ключа и хеш от хешкода  | ```hash(*key*.hashCode())```
+2+| определяем индекс бакета в массиве       | ```indexFor(*hash*, tableLength)```
+2+| ищем совпадение хеша и ключа             | ```if (e.hash == hash && (e.key == key \|\| key.equals(e.key)))```
+>| true | перезаписываем *value*             | ```V oldValue = e.value; e.value = value; *return* oldValue;```
+>| else | добавляем *key-value*              | ```addNode(hash, key, value, index)```
+>|      | достаем цепочку элементов          | ```Node<K, V> *pair* = table[index];```
+>|      | кладем новый элемент со цепочкой   | ```table[index] = new Node<K, V>(hash, key, value, *pair*);```
+|==================================
+
++++ </div></details> +++
+//endregion
