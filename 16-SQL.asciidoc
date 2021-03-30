@@ -1,0 +1,71 @@
+// 16. SQL & DB
+:tab: {nbsp}{nbsp}{nbsp}{nbsp}{nbsp}
+
+//region normalization
++++ <details><summary> +++
+Normalization
++++ </summary><div> +++
+
+[small]#- Нормальная форма базы данных – это набор правил и критериев, которым должна отвечать база данных. +
+- Нормализация – это процесс удаления избыточных данных. Проектирование БД с минимальной избыточностью +
+{tab} Устранения аномалий +
+{tab} Повышения производительности +
+{tab} Повышения удобства управления данными#
+
+[small]#Таблицы должны соответствовать реляционной модели данных и соблюдать реляционные принципы. +
+1NF +
+{tab} В таблице не должно быть дублирующих строк +
+{tab} В каждой ячейке таблицы хранится атомарное значение (одно не составное значение) +
+{tab} В столбце хранятся данные одного типа +
+{tab} Отсутствуют массивы и списки в любом виде +
+2NF +
+{tab} Таблица должна находиться в первой нормальной форме +
+{tab} Таблица должна иметь уникальный ключ, однозначно идентифицирующий запись. +
+{tab} Все неключевые столбцы таблицы должны зависеть от полного ключа (в случае если он составной) +
+3NF +
+{tab} В таблицах не должно быть транзитивных зависимостей – когда неключевые столбцы зависят от значений других неключевых столбцов. +
+3 BCNF - Boyce–Codd normal form +
+{tab} Ключевые атрибуты составного ключа не должны зависеть от неключевых атрибутов. +
+{tab} (Часть составного первичного ключа не должна зависеть от неключевого столбца.)#
+
++++ </div></details> +++
+//endregion
+//region SQL statements
++++ <details><summary> +++
+SQL statements
++++ </summary><div> +++
+
+[.small, cols="3,2,4,6", width="100%"]
+|==================================
+|SELECT <smth>  | AS <alias> | WHERE <кол> = <знач> | ORDER BY <кол>, <кол> ASC/DESC
+|выборка        | псевдоним  | условие              | сортировка
+|==================================
+
+[small]#*insert* +
+INSERT INTO <таб>(<кол>, <кол>) VALUES(<знач>,<знач>) +
+UPDATE <таб> SET <кол> = <знач>, <кол> = <знач> WHERE <кол> = <знач> +
+DELETE FROM <таб> WHERE <кол> = <знач> +
+*aggregation* +
+SELECT COUNT (+++*+++) FROM <таб> WHERE <кол> = <знач> +
+SELECT MIN/MAX/AVG/SUM(<кол>) FROM <таб> +
+*range* +
+SELECT <smth> FROM <таб> WHERE <кол> IN/NOT IN (<знач>, <знач>) +
+SELECT <smth> FROM <таб> WHERE <кол> BETWEEN/NOT BETWEEN <знач> AND <знач> +
+*join* +
+SELECT * FROM Orders (INNER) JOIN Customers +
+ON Orders.CustomerID=Customers.CustomerID; +
+SELECT * FROM Orders (OUTER) LEFT/RIGHT JOIN Customers +
+ON Orders.CustomerID=Customers.CustomerID; +
+*like* with *wildcards* +
+SELECT <smth> WHERE <кол> NOT LIKE '%contains%' +
+{tab} '_' - один любой символ +
+{tab} '[acx]' - один символ либо a, либо c, либо x +
+{tab} '[a-f]' - один символ в диапазоне a-f +
+{tab} '[!a-f]' - один символ НЕ в диапазоне a-f# +
+
++++ </div></details> +++
+//endregion
+
+
+
+https://www.sql-ex.ru/register.php[coding tasks]
