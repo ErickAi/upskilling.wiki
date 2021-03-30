@@ -1,0 +1,11 @@
+// 16. Hibernate
+:tab: {nbsp}{nbsp}{nbsp}{nbsp}{nbsp}
+
+//region Hibernate
++++ <details><summary> +++
+Hibernate
++++ </summary><div> +++
+
+
++++ </div></details> +++
+//endregion

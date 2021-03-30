@@ -1,0 +1,11 @@
+// 12. Testing
+:tab: {nbsp}{nbsp}{nbsp}{nbsp}{nbsp}
+
+//region Testing
++++ <details><summary> +++
+Testing
++++ </summary><div> +++
+
+
++++ </div></details> +++
+//endregion
