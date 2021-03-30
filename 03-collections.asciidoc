@@ -15,7 +15,7 @@ image:https://github.com/ErickAi/upskilling/blob/master/images/Java-Map-hierarch
 +++ </div></details> +++
 // endregion
 
-// region Hierarchy
+// region HashMap
 +++ <details><summary> +++
 *HashMap*
 +++ </summary><div> +++
