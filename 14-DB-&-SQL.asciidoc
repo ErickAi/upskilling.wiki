@@ -1,4 +1,4 @@
-// 16. SQL & DB
+// 14. DB & SQL
 :tab: {nbsp}{nbsp}{nbsp}{nbsp}{nbsp}
 
 //region SQL statements
@@ -60,7 +60,7 @@ Indexes & Keys
 
 +++ </div></details> +++
 //endregion
-//region Keys & Indexes
+//region Views
 +++ <details><summary> +++
 Views
 +++ </summary><div> +++
