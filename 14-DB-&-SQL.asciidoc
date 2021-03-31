@@ -3,7 +3,7 @@
 
 //region SQL statements
 +++ <details><summary> +++
-SQL statements
+*SQL statements*
 +++ </summary><div> +++
 
 [.small, cols="3,2,4,6", width="100%"]
@@ -32,13 +32,13 @@ SELECT <smth> WHERE <кол> NOT LIKE '%contains%' +
 {tab} '_' - один любой символ +
 {tab} '[acx]' - один символ либо a, либо c, либо x +
 {tab} '[a-f]' - один символ в диапазоне a-f +
-{tab} '[!a-f]' - один символ НЕ в диапазоне a-f# +
+{tab} '[!a-f]' - один символ НЕ в диапазоне a-f#
 
 +++ </div></details> +++
 //endregion
 //region Keys & Indexes
 +++ <details><summary> +++
-Indexes & Keys
+*Indexes & Keys*
 +++ </summary><div> +++
 
 [small]#- Индекс - объект базы данных, создаваемый с целью повышения производительности поиска данных. +
@@ -62,7 +62,7 @@ Indexes & Keys
 //endregion
 //region Views
 +++ <details><summary> +++
-Views
+*Views*
 +++ </summary><div> +++
 
 [small]#Представление - виртуальная (логическая) таблица, представляющая собой поименованный запрос (синоним к запросу), который будет подставлен как подзапрос при использовании представления. +
@@ -78,7 +78,7 @@ Views
 //endregion
 //region Normalization
 +++ <details><summary> +++
-Normalization
+*Normalization*
 +++ </summary><div> +++
 
 [small]#- Нормальная форма базы данных – это набор правил и критериев, которым должна отвечать база данных. +

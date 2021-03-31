@@ -1,11 +1,58 @@
 // 08. Multithreading
 :tab: {nbsp}{nbsp}{nbsp}{nbsp}{nbsp}
 
-//region Multithreading
+[small]#- Multithreading - способность процессора выполнять задачи параллельно +
+Process - программа, запущенная в операционной системе с изолированной областью памяти. +
+Thread - Поток (Нить) / Стек вызовов - последовательность команд выполняемых процессором и управляемая шедулером. +
+Sheduler - часть операционной системы. Перераспределяет кванты времени между потоками. +
+- *Tread* vs *Stream* vs *StreamAPI* +
+Lost update#
+
+//region Thread states
 +++ <details><summary> +++
-Multithreading
+*Thread states*
++++ </summary><div> +++
+
+image:https://github.com/ErickAi/upskilling/blob/master/images/Thread-states.png["Java-Map-hierarchy", widht=auto]
+
+image::../images/Thread-states.png[]
+
++++ </div></details> +++
+//endregion
+//region Synchronization
++++ <details><summary> +++
+*Synchronization*
++++ </summary><div> +++
+
+[small]#- *synchronized*#
+[.small,cols="2"]
+|==================================
+a|
+----
+void method(){
+  synchronized (this/monitor) {
+    counter++;
+  }
+}
+----
+a|
+----
+synchronized void method(){
+  counter++;
+}
+----
+
+|==================================
+
++++ </div></details> +++
+//endregion
+//region Wait - Notify
++++ <details><summary> +++
+*Wait - Notify*
 +++ </summary><div> +++
 
 
 +++ </div></details> +++
 //endregion
+
+
