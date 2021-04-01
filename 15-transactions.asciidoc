@@ -1,11 +1,40 @@
 // 15. Transactions
 :tab: {nbsp}{nbsp}{nbsp}{nbsp}{nbsp}
 
-//region Transactions
+Транзакция - последовательность операций, соответствующих ACID принципам.
+
+//region ACID
 +++ <details><summary> +++
-Transactions
+*ACID*
++++ </summary><div> +++
+
+[small]#- *Atomicity* (Атомарность) – чтобы все операции входящие в единицу работы должны завершиться успешно, либо не выполниться вовсе(откатиться). +
+- *Consistency* (Согласованность) — после фиксации транзакции база данных должна находиться в консистентном состоянии. +
+- *Isolation* (Изолированность) — Результат выполнения параллельных транзакций должен быть таким, как если бы транзакции выполнялись последовательно. +
+- *Durability* (Надежность/Долговечность) — результат совершенной транзакции должен сохранится в случае сбоя системы.#
+
++++ </div></details> +++
+//endregion
+//region Transaction isolation levels
++++ <details><summary> +++
+*Transaction isolation levels*
 +++ </summary><div> +++
 
 
 +++ </div></details> +++
 //endregion
+
+- SET TRANSACTION[READONLY | READWRITE]
+- SAVEPOINT SAVEPOINT_NAME
+- COMMIT / ROLLBACK
+
+[.small,cols="3,2,2,2,2", options="header"]
+|==================================
+| Isolation level  | Phantom reading | Unrepeatable read | "Dirty" read | Lost update
+| READ UNCOMMITTED | -               | -                 | -            | +
+| READ COMMITTED   | -               | -                 | +            | +
+| REPEATABLE READ  | -               | +                 | +            | +
+| SERIALIZABLE     | +               | +                 | +            | +
+|==================================
+
+
