@@ -1,4 +1,5 @@
 // 13. Spring
+:tab: {nbsp}{nbsp}{nbsp}{nbsp}{nbsp}
 
 //region Spring framework
 +++ <details><summary> +++
@@ -21,13 +22,15 @@
 +++ </summary><div> +++
 
 [small]#- Injection types. +
-- new Object() - объект не управляется спрингом. +
-- field injection - жесткое задание зависимостей.
-В тестах не замокать. +
-- method (setter) injection - `@Qualifier` and `@Primary`#
+{tab} new Object() - объект не управляется спрингом. +
+{tab} field injection - жесткое задание зависимостей. В тестах не замокать. +
+{tab} method (setter) injection +
+{tab} constructor injection +
+- `@Qualifier` and `@Primary`#
 
 [.small,cols="3,2,2,2,2"]
 |==================================
+5+^|Bean scopes
 | singleton (default) | globalSession | session | request | prototype |
 |==================================
 
