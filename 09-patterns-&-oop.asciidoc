@@ -1,4 +1,21 @@
 // 10. Design patterns.
+:tab: {nbsp}{nbsp}{nbsp}{nbsp}{nbsp}
+
+//region Paradigms
++++ <details><summary> +++
+*Paradigms*
++++ </summary><div> +++
+
+[small]#- Полиморфизм — свойство системы, позволяющее иметь множество реализаций одного интерфейса. +
+- Наследование — это механизм системы, который позволяет, наследовать свойства и поведение родительских классов для дальнейшего расширения или модификации. +
+- Инкапсуляция — это контроль доступа к полям и методам объекта. Под контролем доступа подразумевается не только можно/неможно, но и различные валидации, подгрузки, вычисления и прочее динамическое поведение.#
+
+[small]#- Композиция — композирующий объект ВКЛЮЧАЕТ в себя другие объекты. Жизненный цикл дочернего объекта совпадает с жизненным циклом родительского. +
+- Агрегация — агрегирующий объект СОДЕРЖИТ в себе другие объекты. Жизненный цикл дочернего объекта не зависит от жизненного цикла родительского, и может использоваться другими объектами.#
+
++++ </div></details> +++
+//endregion
+
 
 //region SOLID
 +++ <details><summary> +++
@@ -23,53 +40,33 @@
 
 +++ </div></details> +++
 //endregion
-//region Generative
+//region Patterns
 +++ <details><summary> +++
-*Generative - порождающие*
+*Patterns*
 +++ </summary><div> +++
 
-Удобное и безопасное создание новых объектов или семейств объектов.
+[.small, cols="3", options="header"]
+|==================================
+|*Generative (порождающие)* |*Structural (Структурные)* |  *Behavioral - Поведенческие* +
+|[small]#Удобное и безопасное создание новых объектов или семейств объектов#
+|[small]#Отвечают за построение удобных в поддержке иерархий классов.#
+|[small]#Решают задачи эффективного и безопасного взаимодействия между объектами программы.#
+|Factory Method - Фабричный метод       | Facade - Фасад            | Chain of Responsibility - Цепочка обязанностей
+|Abstract Factory - Абстрактная фабрика | Bridge - Мост             | Command/Action - Команда/Действие
+|Builder - Строитель                    | Composite - Компоновщик   | Iterator - Итератор
+|Prototype - Прототип                   | Flyweight - Легковес      | Mediator - Посредник
+|Singleton - Одиночка                   | Adapter - Адаптер         | Observer - Наблюдатель
+|                                       | Decorator - Декоратор     | Visitor - Посетитель
+|                                       | Proxy - Заместитель       | Template Method - Шаблонный метод
+|                                       |                           | Memento - Снимок
+|                                       |                           | State - Состояние
+|                                       |                           | Strategy - Стратегия
+|==================================
 
-- Factory Method - Фабричный метод
-- Abstract Factory - Абстрактная фабрика
-- Builder - Строитель
-- Prototype - Прототип
-- Singleton - Одиночка
-+++ </div></details> +++
-//endregion
-//region Structural
-+++ <details><summary> +++
-*Structural - Структурные*
-+++ </summary><div> +++
-
-Отвечают за построение удобных в поддержке иерархий классов.
-
-- Facade - Фасад
-- Bridge - Мост
-- Composite - Компоновщик
-- Flyweight - Легковес
-- Adapter/Wrapper - Адаптер/Обертка. адаптирует несовместимые интерфейсы.
-- Decorator/Wrapper - Декоратор/Обертка. добавляет новые методы к существующим.
-- Proxy - Заместитель. замещает объект добавляя новую функциональность к существующим методам объекта.
-
-+++ </div></details> +++
-//endregion
-//region Behavioral
-+++ <details><summary> +++
-*Behavioral - Поведенческие*
-+++ </summary><div> +++
-
-- Chain of Responsibility - Цепочка обязанностей
-- Command/Action - Команда/Действие
-- Iterator - Итератор
-- Mediator - Посредник
-- Observer - Наблюдатель
-- Visitor - Посетитель
-- Template Method - Шаблонный метод
-- Memento - Снимок
-- State - Состояние
-- Strategy - Стратегия
-
+[small]#Отличия шаблонов +
+{tab} - Adapter/Wrapper - Адаптер/Обертка. адаптирует несовместимые интерфейсы. +
+{tab} - Decorator/Wrapper - Декоратор/Обертка. добавляет новые методы к существующим. +
+{tab} - Proxy - Заместитель. замещает объект добавляя новую функциональность к существующим методам объекта#
 
 +++ </div></details> +++
 //endregion
@@ -87,9 +84,6 @@ Chain of responsibilities - BeanPostProcessor, SecurityFilterChain
 
 +++ </div></details> +++
 //endregion
-
-
-http://sergeyteplyakov.blogspot.com/2014/11/di-vs-dip-vs-ioc.html
 
 https://learning.oreilly.com/library/view/patterns-of-enterprise/0321127420/
 
